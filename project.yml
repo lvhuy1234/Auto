@@ -10,9 +10,9 @@ settings:
     CURRENT_PROJECT_VERSION: "1"
     DEVELOPMENT_TEAM: ""
     CODE_SIGN_STYLE: Manual
-    CODE_SIGNING_REQUIRED: NO
-    CODE_SIGNING_ALLOWED: NO
-    ENABLE_BITCODE: NO
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGNING_ALLOWED: "NO"
+    ENABLE_BITCODE: "NO"
 targets:
   FBAutoPro:
     type: application
@@ -20,6 +20,12 @@ targets:
     deploymentTarget: "15.0"
     sources:
       - path: FBAutoPro
+        excludes:
+          - "Info.plist"
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fbautopro.FBAutoPro
     info:
       path: FBAutoPro/Info.plist
       properties:
@@ -34,8 +40,3 @@ targets:
           - UIInterfaceOrientationLandscapeRight
         NSAppTransportSecurity:
           NSAllowsArbitraryLoads: true
-          schemes:
-  FBAutoPro:
-    build:
-      targets:
-        FBAutoPro: all
