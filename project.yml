@@ -34,3 +34,8 @@ targets:
           - UIInterfaceOrientationLandscapeRight
         NSAppTransportSecurity:
           NSAllowsArbitraryLoads: true
+          schemes:
+  FBAutoPro:
+    build:
+      targets:
+        FBAutoPro: all
